@@ -79,7 +79,7 @@ The model achieves good accuracy (~84%) in predicting heart disease risk.
 
 ## 👨‍💻 Author
 - Babalu Goswami
-- Beginner in Machine Learning
+- Machine Learning Enthusiast
 
 ---
 
